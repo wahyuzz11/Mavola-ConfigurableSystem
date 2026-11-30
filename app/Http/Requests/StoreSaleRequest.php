@@ -38,7 +38,6 @@ class StoreSaleRequest extends FormRequest
             'products.*.quantity' => ['required','integer','min:1'],
             'products.*.price' => ['required','numeric','min:0'],
             'products.*.subtotal' => ['required','numeric','min:0'],
-            'producst.*.cogs_sale' => ['required','numeric','min:0'],
         ];
 
             

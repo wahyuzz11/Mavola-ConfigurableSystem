@@ -14,8 +14,7 @@ return new class extends Migration
         Schema::create('sale_details', function (Blueprint $table) {
             $table->id();
             $table->decimal('subtotal', 15, 2);
-            $table->decimal('quantity', 10, 2);
-            $table->decimal('cogs_sale',15,2);
+            $table->decimal('quantity', 10, 2); 
             $table->foreignId('sales_id')->constrained('sales');
             $table->foreignId('products_id')->constrained('products');
             $table->timestamps();

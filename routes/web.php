@@ -78,9 +78,9 @@ route::get('/settings/sale', [ConfigurationController::class, 'getSaleConfigurat
 route::post('/updateSaleConfig', [ConfigurationController::class, 'updateSaleConfiguration'])->name('configuration.updateSale');
 
 Route::resource('layouts', MenuController::class);
-Route::resource('sales', SaleController::class);
+Route::resource('sales', SaleController::class)->only(['index','create','show']);
 Route::resource('purchases', PurchaseController::class);
-Route::resource('products', ProductController::class);
+Route::resource('products', ProductController::class)->only(['index','create','show']);
 Route::resource('settings', ConfigurationController::class);
 Route::resource('batches', ProductBatchController::class);
 Route::resource('debts', DebtHistoryController::class);
