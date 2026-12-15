@@ -15,7 +15,7 @@ enum Role:string
             self::Owner => 'Pemilik',
             self::Cashier => 'kasir',
             self::Purchasing => 'pembelian',
-            self::Accountant => 'akuntant',
+            self::Accountant => 'akuntan',
         };
     }
 }

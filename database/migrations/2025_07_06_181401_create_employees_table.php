@@ -16,7 +16,7 @@ return new class extends Migration
             $table->string('name', 45);
             $table->string('phone_number', 45);
             $table->longText('address');
-            $table->enum('position', ['owner', 'employees']);
+            $table->string('role',20)->default('cashier');
             $table->timestamps();
             $table->softDeletes();
         });
