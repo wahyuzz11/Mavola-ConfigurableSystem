@@ -18,7 +18,7 @@ return new class extends Migration
             $table->string('password', 255);
             $table->foreignId('employees_id')->constrained('employees');
             $table->timestamp('last_login_at')->nullable();
-            $table->remmeberToken();
+            $table->rememberToken();
             $table->timestamps();
             $table->softDeletes();
         });

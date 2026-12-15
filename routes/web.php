@@ -93,6 +93,14 @@ Route::post('/register', [UserController::class, 'register']);
 Route::post('/logout', [UserController::class, 'logout'])->middleware('auth');
 
 
+
+
+
+
+
+
+
+
 // Redirect root to login
 Route::redirect('/', '/login');
 

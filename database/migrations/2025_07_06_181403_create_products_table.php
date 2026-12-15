@@ -21,7 +21,6 @@ return new class extends Migration
             $table->decimal('total_stock',10,2);
             $table->string('unit_name', 45);
             $table->integer('expired_date_settings');
-            $table->decimal('price',15,2);
             $table->decimal('cogs_cost',15,2);
             $table->foreignId('categories_id')->constrained('categories');
             $table->timestamps();
